@@ -1,6 +1,6 @@
 # skills
 
-My agent skills and global instructions for Claude Code and Codex. Private.
+My agent skills and global instructions for Claude Code and Codex.
 
 ## Install on a new machine
 
@@ -29,20 +29,20 @@ is safe, and needed after adding a skill. To update: `git pull`.
 
 - `<skill>/SKILL.md`: one folder per skill.
 - `global/AGENTS.md`: global instructions shared by Codex and Claude.
-- `skills-cheat-sheet.html`: overview of the skills.
 
 ## Skills and sources
 
 | Skill | Source | License |
 | --- | --- | --- |
-| `finish-change`, `review-loop`, `council` | Own, adapted from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | MIT, Theo Browne |
-| `model-map` | Own | |
+| `model-map` | Own | MIT |
+| `finish-change`, `review-loop`, `council` | Own, adapted from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | MIT |
 | `grilling`, `grill-me`, `grill-with-docs`, `domain-modeling`, `prototype`, `handoff` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
-| `create-verification-skill`, `maintain-verification-skill`, `bro`, `unslop`, `technical-writing` | [cursor/plugins pstack](https://github.com/cursor/plugins/tree/main/harness/pstack) | See upstream |
-| `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | See upstream |
-| `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | See upstream |
-| `aspire`, `aspireify` | Aspire | See upstream |
-| `deslop` | Unknown | Check before publishing |
+| `create-verification-skill`, `maintain-verification-skill`, `bro`, `unslop`, `technical-writing` | [cursor/plugins pstack](https://github.com/cursor/plugins/tree/main/harness/pstack) | MIT |
+| `deslop` | [cursor/plugins cursor-team-kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) | MIT |
+| `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 |
+| `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT |
+| `aspire`, `aspireify` | [microsoft/aspire-skills](https://github.com/microsoft/aspire-skills) | MIT |
 
-Third-party skills are copied here so one clone sets up a machine. Check their
-licenses before making this repo public.
+Third-party skills are copied here so one clone sets up a machine. Their
+license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). My own
+work is under the [MIT license](LICENSE).
