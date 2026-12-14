@@ -17,7 +17,9 @@ with evidence, and keep the change small. This works on local changes and PRs.
 - Extend to five only when the user asks, or an evidenced blocker or should-fix
   remains in security, permissions, data loss, or state and concurrency.
 - Use one reviewer per round, unless the user asked for a
-  [council](../council/SKILL.md). Reviewers must not start other agents.
+  [council](../council/SKILL.md) or model-map names a second reviewer for
+  the change. Run both reviewers in parallel with the same brief and merge
+  their findings. Reviewers must not start other agents.
 - Stop on approval or only nits. Formatting and comment-only fixes, declined
   nits, and deleting or trimming low-value tests need no new round unless they
   change the meaning under review.
