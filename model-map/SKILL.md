@@ -15,9 +15,10 @@ model, effort, provider, or workspace always wins over this map.
 | Routine implementation, coordination, project memory, test-run triage | GPT Astra | medium |
 | Root-cause analysis, demanding backend change, version compatibility | GPT Astra | high |
 | New view or UI workflow, design and implementation | Claude Opus | high (bounded work: medium) |
+| Graphics as code and 3D: SVG, icons, illustrations, WebGL/Three.js, shaders, game engines and prototypes | GPT Astra | high |
 | Code review | GPT Astra, or Claude Opus if Astra wrote the change | high |
 | Architecture, migration planning, design review | GPT Astra | high |
-| Critical review: auth, permissions, customer data, payments, hard-to-undo migrations | GPT Astra | xhigh |
+| Critical review: auth, permissions, customer data, payments, hard-to-undo migrations | GPT Astra, plus Claude Opus as a second reviewer | xhigh (Opus: high) |
 | Coordinating broad work across several projects | Claude Opus | high |
 | Bulk mechanical edits, wide read-only searches | Claude Sonnet or Claude Opus | low |
 
@@ -29,6 +30,10 @@ GPT-6.3 Astra medium matched GPT-6.2 Sol's best score at about half the cost
 per task. Its usage numbers were still preliminary. If Astra exhausts
 subscription limits, move routine work back to GPT Sol or to Claude Opus
 medium.
+
+GPT Astra tends to report findings that sound plausible but are not true or
+not worth acting on, especially when it reviews another model's work. Check
+each of its findings against the code before acting on it.
 
 ## Resolve the family to a model
 
