@@ -12,17 +12,23 @@ model, effort, provider, or workspace always wins over this map.
 
 | Role | Model family | Effort |
 | --- | --- | --- |
-| Routine implementation, coordination, project memory, test-run triage | GPT Sol | medium |
-| Root-cause analysis, demanding backend change, version compatibility | GPT Sol | high |
+| Routine implementation, coordination, project memory, test-run triage | GPT Astra | medium |
+| Root-cause analysis, demanding backend change, version compatibility | GPT Astra | high |
 | New view or UI workflow, design and implementation | Claude Opus | high (bounded work: medium) |
-| Code review | GPT Sol, or Claude Opus if Sol wrote the change | high |
+| Code review | GPT Astra, or Claude Opus if Astra wrote the change | high |
 | Architecture, migration planning, design review | GPT Astra | high |
 | Critical review: auth, permissions, customer data, payments, hard-to-undo migrations | GPT Astra | xhigh |
 | Coordinating broad work across several projects | Claude Opus | high |
-| Bulk mechanical edits, wide read-only searches | Claude Sonnet or GPT Sol | low |
+| Bulk mechanical edits, wide read-only searches | Claude Sonnet or Claude Opus | low |
 
-For a council review, use one seat each: Claude Opus high, GPT Sol high,
-GPT Astra xhigh.
+For a council review, use one seat each: Claude Opus high, GPT Astra xhigh,
+GPT Sol high. Sol keeps the third seat for a different model family.
+
+GPT Astra replaced GPT Sol on 2026-12-14. On the Artificial Analysis Index,
+GPT-6.3 Astra medium matched GPT-6.2 Sol's best score at about half the cost
+per task. Its usage numbers were still preliminary. If Astra exhausts
+subscription limits, move routine work back to GPT Sol or to Claude Opus
+medium.
 
 ## Resolve the family to a model
 
