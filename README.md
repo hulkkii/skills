@@ -40,9 +40,13 @@ is safe, and needed after adding a skill. To update: `git pull`.
 | `create-verification-skill`, `maintain-verification-skill`, `bro`, `unslop`, `technical-writing` | [cursor/plugins pstack](https://github.com/cursor/plugins/tree/main/harness/pstack) | MIT |
 | `deslop` | [cursor/plugins cursor-team-kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) | MIT |
 | `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 |
-| `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT |
-| `aspire`, `aspireify` | [microsoft/aspire-skills](https://github.com/microsoft/aspire-skills) | MIT |
 
 Third-party skills are copied here so one clone sets up a machine. Their
 license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). My own
 work is under the [MIT license](LICENSE).
+
+These skills are installed separately from their upstream and are ignored by
+git here: `find-skills` from
+[vercel-labs/skills](https://github.com/vercel-labs/skills), and `aspire` and
+`aspireify` from [microsoft/aspire-skills](https://github.com/microsoft/aspire-skills).
+Re-run the installer after installing them to link them for Claude.
