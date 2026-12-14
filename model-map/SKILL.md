@@ -23,17 +23,7 @@ model, effort, provider, or workspace always wins over this map.
 | Bulk mechanical edits, wide read-only searches | Claude Sonnet or Claude Opus | low |
 
 For a council review, use one seat each: Claude Opus high, GPT Astra xhigh,
-GPT Sol high. Sol keeps the third seat for a different model family.
-
-GPT Astra replaced GPT Sol on 2026-12-14. On the Artificial Analysis Index,
-GPT-6.3 Astra medium matched GPT-6.2 Sol's best score at about half the cost
-per task. Its usage numbers were still preliminary. If Astra exhausts
-subscription limits, move routine work back to GPT Sol or to Claude Opus
-medium.
-
-GPT Astra tends to report findings that sound plausible but are not true or
-not worth acting on, especially when it reviews another model's work. Check
-each of its findings against the code before acting on it.
+GPT Sol high.
 
 ## Resolve the family to a model
 
@@ -46,8 +36,8 @@ hardcode version IDs or pick an older version unless the user names it.
 ## Fast mode for GPT models
 
 Until 2026-12-31, set the fast service tier (in River: `serviceTier:
-priority`) for GPT models. It has no extra cost in December 2026. From
-2027-01-01 on, use the default tier unless the user asks for fast.
+priority`) for GPT models. From 2027-01-01 on, use the default tier unless
+the user asks for fast.
 
 ## Rules
 
@@ -61,4 +51,5 @@ priority`) for GPT models. It has no extra cost in December 2026. From
 
 When a newer model in a listed family appears, or a new family fits a role
 better, suggest updating this map to the user with a short reason. Change the
-map only with the user's decision.
+map only with the user's decision, and record the reason and sources in
+[NOTES.md](NOTES.md).
