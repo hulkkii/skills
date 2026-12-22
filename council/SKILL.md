@@ -1,14 +1,14 @@
 ---
 name: council
-description: Review a change or plan with three independent reviewers on different models, and loop until they agree.
+description: Review a change or plan with independent reviewers on different models, and loop until they agree.
 disable-model-invocation: true
 license: MIT
 ---
 
 # Council
 
-Run [review-loop](../review-loop/SKILL.md) with three reviewers per round
-instead of one. Its scope, budget, brief, finding rules, and stop conditions
+Run [review-loop](../review-loop/SKILL.md) with several reviewers per
+round instead of one. Its scope, budget, brief, finding rules, and stop conditions
 all apply. This file only lists what changes.
 
 Use a council when the user asks for one. For critical changes (auth,

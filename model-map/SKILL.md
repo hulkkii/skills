@@ -13,8 +13,8 @@ model, effort, provider, or workspace always wins over this map.
 | Role | Model family | Effort |
 | --- | --- | --- |
 | Routine implementation, coordination, project memory, test-run triage | GPT Astra | medium |
-| Root-cause analysis, demanding backend change, version compatibility | GPT Astra | high |
-| New view or UI workflow, design and implementation | Claude Opus | high (bounded work: medium) |
+| Root-cause analysis, demanding backend change, version compatibility | GPT Astra, or Claude Opus | high (Opus: medium) |
+| New view or UI workflow, design and implementation | Claude Opus | medium (high if needed) |
 | Graphics as code and 3D: SVG, icons, illustrations, WebGL/Three.js, shaders, game engines and prototypes | GPT Astra | high |
 | Code review | GPT Astra, or Claude Opus if Astra wrote the change | high |
 | Architecture, migration planning, design review | GPT Astra | high |
@@ -22,15 +22,14 @@ model, effort, provider, or workspace always wins over this map.
 | Coordinating broad work across several projects | Claude Opus | high |
 | Bulk mechanical edits, wide read-only searches | Claude Sonnet or Claude Opus | low |
 
-For a council review, use one seat each: Claude Opus high, GPT Astra xhigh,
-GPT Sol high.
+For a council review, use two seats: Claude Opus high and GPT Astra xhigh.
 
 ## Resolve the family to a model
 
 The table names families, not versions. Always use the newest version of the
 family in the host's current catalog (in River: `orchestrator_capabilities`).
-For example, if the catalog lists `gpt-6.2-sol` and `gpt-6.1-sol`, GPT Sol
-means `gpt-6.2-sol`. When a `gpt-6.3-sol` appears, use that instead. Do not
+For example, if the catalog lists `gpt-6.3-astra` and `gpt-6.2-astra`, GPT
+Astra means `gpt-6.3-astra`. When a newer Astra appears, use that instead. Do not
 hardcode version IDs or pick an older version unless the user names it.
 
 ## Fast mode for GPT models
@@ -44,6 +43,10 @@ the user asks for fast.
 - Prefer a reviewer from a different model family than the implementer.
 - If the named family or effort is unavailable, say so. Do not substitute
   silently.
+- If Claude hits its usage limit, use GPT Astra high instead and tell the
+  user. Astra may review Astra's work when the reviewer starts in a fresh
+  thread without the implementer's history.
+- Do not use GPT Sol unless the user names it.
 - Use Claude Fable only when the user names it for the task.
 - Do not raise effort above the table for difficulty alone. Raise it one step
   when a run at the listed effort failed the task's check.
